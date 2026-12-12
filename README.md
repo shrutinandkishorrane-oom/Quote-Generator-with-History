@@ -137,3 +137,4 @@ Quote-Generator-with-History/
 ## Credits
 - Quotes API: [DummyJSON](https://dummyjson.com/)
 - Developed as part of the VirtualWorks Full Stack Development Task 4.
+quoteflow-screenshot.png
