@@ -5,9 +5,6 @@ QuoteFlow is a web-based Quote Generator application built using Python Flask, H
 
 Users can generate new quotes, view recent quote history, and copy quotes easily.
 
-## Screenshot
-
-![QuoteFlow Application](quoteflow-screenshot.png)
 
 ## Technologies Used
 - Python
@@ -139,4 +136,4 @@ Quote-Generator-with-History/
 - Developed as part of the VirtualWorks Full Stack Development Task 4.
 ## Screenshot
 
-![QuoteFlow Application](quoteflow-screenshot.png)
+![QuoteFlow Application](quoteflow-screenshot.webp)
