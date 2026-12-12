@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#111827">
+
+    <title>QuoteFlow | Daily Inspiration</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="container">
+
+        <header class="topbar">
+            <a href="/" class="brand">
+                <span class="brand-icon">✦</span>
+                <span>QuoteFlow</span>
+            </a>
+
+            <span class="top-label">
+                YOUR DAILY DOSE OF INSPIRATION
+            </span>
+        </header>
+
+        <section class="hero">
+
+            <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                A MOMENT OF INSPIRATION
+                <span class="eyebrow-line"></span>
+            </div>
+
+            <h1>
+                Words that inspire.
+                <span>Thoughts that stay.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover meaningful words, collect your favourites,
+                and find a little inspiration every day.
+            </p>
+
+        </section>
+
+        <section class="quote-section">
+
+            <div class="quote-card">
+
+                <div class="card-top">
+                    <span class="card-label">
+                        <span class="live-dot"></span>
+                        YOUR DAILY QUOTE
+                    </span>
+
+                    <span class="quote-symbol">“ ”</span>
+                </div>
+
+                <div class="quote-content">
+
+                    <figure class="quote" id="quote" hidden>
+
+                        <blockquote id="quote-text"></blockquote>
+
+                        <figcaption id="quote-author"></figcaption>
+
+                    </figure>
+
+                    <div class="empty-quote" id="empty-quote">
+                        <div class="empty-icon">✧</div>
+                        <h2>Your next inspiration awaits.</h2>
+                        <p>
+                            Click the button below to discover
+                            a beautiful thought.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="card-divider"></div>
+
+                <div class="quote-actions">
+
+                    <button id="next" class="new-quote-button" type="button">
+                        <span class="button-text">Discover a quote</span>
+                        <span class="button-arrow">↗</span>
+                    </button>
+
+                    <button id="copy" class="copy-button" type="button" disabled>
+                        <span>▢</span>
+                        Copy quote
+                    </button>
+
+                </div>
+
+                <p id="message" class="message" role="status" aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+        <section class="history-section">
+
+            <div class="history-heading">
+
+                <div>
+                    <div class="section-eyebrow">YOUR COLLECTION</div>
+                    <h2>Recent inspiration</h2>
+                    <p>Every thought you've discovered, in one place.</p>
+                </div>
+
+                <div class="history-count">
+                    <span id="history-count">0</span>
+                    <small> / 10 SAVED</small>
+                </div>
+
+            </div>
+
+            <ol id="history" class="history-list"></ol>
+
+            <div id="history-empty" class="history-empty">
+                <span>✧</span>
+                <p>Your quote collection will appear here.</p>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <div class="footer-line"></div>
+            <p>Made for curious minds and thoughtful souls.</p>
+            <span>QUOTEFLOW © 2026</span>
+        </footer>
+
+    </main>
+
+    <script src="/static/app.js"></script>
+
+</body>
+</html>
