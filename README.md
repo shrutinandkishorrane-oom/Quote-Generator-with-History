@@ -136,4 +136,4 @@ Quote-Generator-with-History/
 - Developed as part of the VirtualWorks Full Stack Development Task 4.
 ## Screenshot
 
-![QuoteFlow Application](quoteflow-screenshot.webp)
+![QuoteFlow Application](quoteflow-screenshot.png)
